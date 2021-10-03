@@ -4,8 +4,7 @@ In line with BUMBLE project, our main objective is to develop a generic solution
 ![BUMBLE Blended Modeling Framework - PSS Use Case](https://github.com/MDH-BUMBLE/PSS/blob/main/PSS-Blended-Modeling.jpg)
 <p align="center">
 Figure 1: The High Level Architecture of Proposed Framework
-</p>### 
-
+</p>
 ## View / Download
 [Installation Guide ](https://github.com/MDH-BUMBLE/PSS/blob/main/Installation-Guide.pdf)<br>
 [User Manual](https://github.com/MDH-BUMBLE/PSS/blob/main/User-Manual.pdf)
